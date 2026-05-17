@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_primary">#1E6FBE</color>
+    <color name="blue_dark">#155291</color>
+    <color name="blue_light">#4A90D9</color>
+
+    <color name="color_expired">#F44336</color>
+    <color name="color_critical">#FF6D00</color>
+    <color name="color_warning">#FFC107</color>
+    <color name="color_good">#4CAF50</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Light theme surfaces -->
+    <color name="surface_light">#F5F7FA</color>
+    <color name="surface_variant_light">#EAEEF3</color>
+    <color name="card_bg_light">#2C2C2E</color>
+
+    <!-- Dark theme surfaces -->
+    <color name="surface_dark">#121212</color>
+    <color name="surface_variant_dark">#1E1E1E</color>
+    <color name="card_bg_dark">#2A2A2A</color>
+    <!-- Card surface - light/dark neutral -->
+    <color name="card_surface">#EAEEF3</color>
+    <color name="surface_color">#F5F7FA</color>
+    <color name="text_primary">#000000</color>
+</resources>

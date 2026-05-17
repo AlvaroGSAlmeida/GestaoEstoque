@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestão de Estoque</string>
+    <string name="login">Login</string>
+    <string name="logout">Sair</string>
+    <string name="add_product">Adicionar Produto</string>
+    <string name="search">Buscar</string>
+    <string name="calendar">Calendário</string>
+    <string name="theme">Tema</string>
+    <string name="total">Total</string>
+    <string name="expired">Vencidos</string>
+    <string name="critical">Críticos</string>
+    <string name="out_of_stock">Sem Estoque</string>
+</resources>
